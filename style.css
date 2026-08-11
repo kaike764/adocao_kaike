@@ -1,0 +1,20 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* padronização de cores do background */
+.back-primario {
+    background-color: #e7d06c;
+}
+.back-secundario {
+    background-color: #563e2e;
+}
+
+/* CLASSES DO ANIMAIS */
+.animal-intro {
+    width: 100%;
+    position: absolute;
+    left: -32px;
+    bottom: 0px;
+}
